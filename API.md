@@ -19,28 +19,27 @@
 
 ## GET api/people
 Returns the entire collection of People
-### URI Parameters
-None
-### Body Parameters
-None
 
 ## GET api/people/{search}
 Returns the collection of people where the {search} criteria is contained in either the FirstName or LastName
-### URI Parameters
-string : Example api/people/Joe
-### Body Parameters
-None
+### Parameters
+
+|Type|Name|Description|schema|Example|
+|----|----|-----------|------|-------|
+|URI|{search}|A string to that is contained in a person's first or last name|string|api/people/Joe| 
 
 ## GET api/people/{id}
 Returns the Person with the provided {id}
-### URI Parameters
-int : Example api/people/2
-### Body Parameters
-None
+### Parameters
+
+|Type|Name|Description|schema|Example|
+|----|----|-----------|------|-------|
+|URI|{id}|The ID for a specific person|int|api/people/2|
 
 ## POST api/people
 Adds a new person 
-### URI Parameters
-None
-### Body Parameters
-Person model
+### Parameters
+
+|Type|Name|Description|schema|Example|
+|----|----|-----------|------|-------|
+|Body|Person|The attributes that make up a Person|iPerson|api/people|
