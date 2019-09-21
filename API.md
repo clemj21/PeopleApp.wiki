@@ -37,3 +37,10 @@ Returns the Person with the provided {id}
 int : Example api/people/2
 ### Body Parameters
 None
+
+## POST api/people
+Adds a new person 
+### URI Parameters
+None
+### Body Parameters
+Person model
