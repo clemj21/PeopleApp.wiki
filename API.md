@@ -1,22 +1,5 @@
 # Here are the various REST API calls for PeopleApp
 
-## JSON structure of Person
-
-{
-    
-    "Id": 1,
-    "FirstName": "sample string 2",
-    "LastName": "sample string 3",
-    "Address": "sample string 4",
-    "City": "sample string 5",
-    "State": "sample string 6",
-    "ZipCode": "sample string 7",
-    "Age": 8,
-    "Interests": "sample string 9",
-    "PictureFile": "sample string 10"
-  
-}
-
 ## GET api/people
 Returns the entire collection of People
 
@@ -42,4 +25,4 @@ Adds a new person
 
 |Type|Name|Description|schema|Example|
 |----|----|-----------|------|-------|
-|Body|Person|The attributes that make up a Person|[API](Models#PeopleApp.Models.People)|api/people|
+|Body|Person|The attributes that make up a Person|[PeopleApp.Models.People](Models#PeopleApp.Models.People)|api/people|
