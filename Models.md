@@ -12,7 +12,7 @@
 |ZipCode|Person's zipcode|string|
 |Age|Person's age|int|
 |Interests|Main interests for the person, i.e. Skiing|string|
-|PictureFile|(Deprecated) A link to a person's picture|string|
+|PictureFile|**(Deprecated)** A link to a person's picture|string|
 
 ### JSON structure of Person
 ```
