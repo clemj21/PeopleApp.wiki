@@ -42,4 +42,4 @@ Adds a new person
 
 |Type|Name|Description|schema|Example|
 |----|----|-----------|------|-------|
-|Body|Person|The attributes that make up a Person|[PeopleApp.Models.Person](#PeopleApp.Models.Person)|api/people|
+|Body|Person|The attributes that make up a Person|[API](Models#API-Reference-Models)|api/people|
