@@ -17,6 +17,7 @@ Get-People.ps1 -server "http://localhost:64884"
 ## Get-PeopleSearch.ps1
 Get people using search criteria that search the first and last names
 
+### Parameters
 |Parameter|Description|Default|
 |---------|-----------|-------|
 |server|The URL for the application server|http://localhost:64884|
@@ -30,6 +31,7 @@ Get-PeopleSearch.ps1 -server "http://localhost:64884" -search "H"
 ## Get-PeopleById.ps1
 Get a person by their unique ID
 
+### Parameters
 |Parameter|Description|Default|
 |---------|-----------|-------|
 |server|The URL for the application server|http://localhost:64884|
