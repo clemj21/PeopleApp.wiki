@@ -41,3 +41,30 @@ Get a person by their unique ID
 ```
 Get-PeopleById.ps1 -server "http://localhost:64884" -id 2
 ```
+
+## Add-Person.ps1
+Add a person to the application
+
+### Parameters
+|Parameter|Description|Default|
+|---------|-----------|-------|
+|server|The URL for the application server|http://localhost:64884|
+|body|A PowerShell hash table representing models||
+
+### Example
+```
+$body = @{
+Id = "50"
+FirstName = "John"
+LastName = "Doe"
+Address = "7584 Generic St"
+City = "Oakland"
+State = "CA"
+ZipCode = "95847"
+Age = "32"
+Interests = "Everyday Person"
+PictureFile = ""
+}
+
+Add-Person.ps1 -server "http://localhost:64884" -body $body
+```
