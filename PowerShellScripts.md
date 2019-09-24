@@ -21,7 +21,7 @@ Get people using search criteria that search the first and last names
 |Parameter|Description|Default|
 |---------|-----------|-------|
 |server|The URL for the application server|http://localhost:64884|
-|search|String search criteria to search first and last name|""|
+|search|String search criteria to search first and last name||
 
 ### Example
 ```
