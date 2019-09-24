@@ -49,7 +49,7 @@ Add a person to the application
 |Parameter|Description|Default|
 |---------|-----------|-------|
 |server|The URL for the application server|http://localhost:64884|
-|body|A PowerShell hash table representing models||
+|body|A PowerShell hash table representing [PeopleApp.Models.People](Models#PeopleApp.Models.People)||
 
 ### Example
 ```
