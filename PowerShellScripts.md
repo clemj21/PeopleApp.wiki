@@ -2,7 +2,7 @@
 Found at PeopleApp/PowerShell
 
 ## Get-People.ps1
-Get's all people
+Returns all people
 
 ### Parameters
 |Parameter|Description|Default|
@@ -13,14 +13,29 @@ Get's all people
 ```
 Get-People.ps1 -server "http://localhost:64884"
 ```
+
 ## Get-PeopleSearch.ps1
+Get people using search criteria that search the first and last names
+
 |Parameter|Description|Default|
 |---------|-----------|-------|
 |server|The URL for the application server|http://localhost:64884|
 |search|String search criteria to search first and last name|""|
 
-### Exampe
+### Example
 ```
 Get-PeopleSearch.ps1 -server "http://localhost:64884" -search "H"
 ```
 
+## Get-PeopleById.ps1
+Get a person by their unique ID
+
+|Parameter|Description|Default|
+|---------|-----------|-------|
+|server|The URL for the application server|http://localhost:64884|
+|id|The unique ID that represents a person|1|
+
+### Example
+```
+Get-PeopleById.ps1 -server "http://localhost:64884" -id 2
+```
